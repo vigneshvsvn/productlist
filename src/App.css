@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f4f7fb;
+  color: #172033;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-container {
+  width: min(1300px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.store-header {
+  margin-bottom: 24px;
+}
+
+.store-header h2 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  color: #111827;
+}
+
+.store-header p {
+  margin: 0;
+  max-width: 720px;
+  color: #5f6b7a;
+  line-height: 1.6;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) auto;
+  gap: 18px;
+  align-items: end;
+  margin-bottom: 26px;
+}
+
+.status-message {
+  margin: 48px 0;
+  padding: 28px;
+  border-radius: 8px;
+  background: white;
+  color: #4b5563;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(22, 32, 48, 0.08);
+}
+
+.error-message {
+  color: #b42318;
+}
+
+@media (max-width: 900px) {
+  .controls {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    width: min(100% - 20px, 1300px);
+    padding-top: 22px;
+  }
+
+  .store-header h2 {
+    font-size: 25px;
+  }
+}
